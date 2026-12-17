@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="" />
+    <title>Furnora - Furniture Website Template Free</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+    <!-- Bootstrap + Font Awesome -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" rel="stylesheet" />
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Preloader -->
+    <div id="preloader" aria-hidden="true">
+      <div class="loader-mark"><span></span><span></span><span></span></div>
+      <p>Furnora</p>
+    </div>
+
+    <!-- Custom cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <!-- Fixed Navigation -->
+    <header class="site-header">
+      <nav class="navbar navbar-expand-lg">
+        <div class="container">
+          <a class="navbar-brand" href="index.html" aria-label="Furnora home"> <span class="brand-mark">F</span> Furnora </a>
+
+          <button
+            class="navbar-toggler border-0 shadow-none"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNav"
+            aria-controls="mainNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+              <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+              <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+              <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions d-flex align-items-center gap-3">
+              <button class="icon-btn" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+              <a href="shop.html" class="icon-btn position-relative" aria-label="Shopping bag">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <span class="cart-count">2</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="hero-section">
+        <div class="container">
+          <div class="hero-grid">
+            <div class="hero-copy reveal">
+              <span class="eyebrow">Furniture for slower living</span>
+              <h1>Bring natural warmth <em>home.</em></h1>
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce non neque a nibh malesuada gravida ut a enim.</p>
+              <div class="hero-actions">
+                <a href="shop.html" class="btn btn-primary-custom">Shop collection <i class="fa-solid fa-arrow-right ms-2"></i></a>
+                <a href="#story" class="text-link">Our design story</a>
+              </div>
+              <div class="hero-note">
+                <div class="avatar-stack">
+                  <span><img src="img/avatar-1.jpg" alt="Customer" /></span>
+                  <span><img src="img/avatar-2.jpg" alt="Customer" /></span>
+                  <span><img src="img/avatar-3.jpg" alt="Customer" /></span>
+                </div>
+                <div><strong>4.9/5</strong><small>Loved by 2,000+ homes</small></div>
+              </div>
+            </div>
+
+            <div class="hero-visual reveal">
+              <div class="hero-image-wrap">
+                <img src="img/hero.jpg" alt="Warm contemporary living room furniture" />
+                <div class="floating-card">
+                  <span class="small-label">Featured piece</span>
+                  <strong>Arlo Lounge Chair</strong>
+                  <span>$349 <del>$399</del></span>
+                </div>
+              </div>
+              <div class="hero-shape"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Trust strip -->
+      <section class="trust-strip">
+        <div class="container">
+          <div class="row g-4 text-center">
+            <div class="col-6 col-lg-3"><i class="fa-solid fa-leaf"></i><span>Natural materials</span></div>
+            <div class="col-6 col-lg-3"><i class="fa-solid fa-truck-fast"></i><span>Free delivery over $500</span></div>
+            <div class="col-6 col-lg-3"><i class="fa-solid fa-shield-heart"></i><span>5-year craftsmanship</span></div>
+            <div class="col-6 col-lg-3"><i class="fa-solid fa-arrow-rotate-left"></i><span>30-day easy returns</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Categories -->
+      <section class="section-pad">
+        <div class="container">
+          <div class="section-heading d-flex flex-column flex-lg-row justify-content-between align-items-lg-end reveal">
+            <div>
+              <span class="eyebrow">Explore the home</span>
+              <h2>Pieces for every corner.</h2>
+            </div>
+            <a href="shop.html" class="text-link">View all products <i class="fa-solid fa-arrow-right ms-1"></i></a>
+          </div>
+
+          <div class="category-grid mt-5">
+            <a href="shop.html" class="category-card category-large reveal">
+              <img src="img/cat-1.jpg" alt="Sofas" />
+              <div>
+                <span>01</span>
+                <h3>Living room</h3>
+                <p>Soft seating & relaxed forms</p>
+              </div>
+            </a>
+            <a href="shop.html" class="category-card reveal">
+              <img src="img/cat-2.jpg" alt="Dining furniture" />
+              <div>
+                <span>02</span>
+                <h3>Dining</h3>
+                <p>Gather around beautifully</p>
+              </div>
+            </a>
+            <a href="shop.html" class="category-card reveal">
+              <img src="img/cat-3.jpg" alt="Bedroom furniture" />
+              <div>
+                <span>03</span>
+                <h3>Bedroom</h3>
+                <p>Rest, reset, repeat</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Products -->
+      <section class="section-pad section-soft">
+        <div class="container">
+          <div class="section-heading d-flex flex-column flex-lg-row justify-content-between align-items-lg-end reveal">
+            <div>
+              <span class="eyebrow">New arrivals</span>
+              <h2>Made to stay.</h2>
+            </div>
+            <a href="shop.html" class="text-link">Shop all <i class="fa-solid fa-arrow-right ms-1"></i></a>
+          </div>
+
+          <div class="row g-4 mt-4">
+            <div class="col-6 col-lg-3 reveal">
+              <article class="product-card">
+                <div class="product-media">
+                  <span class="badge-soft">New</span><button class="heart-btn" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button
+                  ><img src="img/product-1.png" alt="Lena armchair" />
+                </div>
+                <div class="product-info">
+                  <p>Seating</p>
+                  <h3>Lena Armchair</h3>
+                  <div class="price">$429</div>
+                </div>
+              </article>
+            </div>
+            <div class="col-6 col-lg-3 reveal">
+              <article class="product-card">
+                <div class="product-media">
+                  <span class="badge-soft">Bestseller</span><button class="heart-btn" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button
+                  ><img src="img/product-2.png" alt="Milo side table" />
+                </div>
+                <div class="product-info">
+                  <p>Tables</p>
+                  <h3>Milo Side Table</h3>
+                  <div class="price">$189</div>
+                </div>
+              </article>
+            </div>
+            <div class="col-6 col-lg-3 reveal">
+              <article class="product-card">
+                <div class="product-media">
+                  <button class="heart-btn" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button
+                  ><img src="img/product-3.png" alt="Nora bed" />
+                </div>
+                <div class="product-info">
+                  <p>Bedroom</p>
+                  <h3>Nora Platform Bed</h3>
+                  <div class="price">$899</div>
+                </div>
+              </article>
+            </div>
+            <div class="col-6 col-lg-3 reveal">
+              <article class="product-card">
+                <div class="product-media">
+                  <span class="badge-soft accent">-15%</span><button class="heart-btn" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button
+                  ><img src="img/product-4.png" alt="Owen dining table" />
+                </div>
+                <div class="product-info">
+                  <p>Dining</p>
+                  <h3>Owen Dining Table</h3>
+                  <div class="price">$679 <del>$799</del></div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Story -->
+      <section id="story" class="section-pad story-section">
+        <div class="container">
+          <div class="story-grid">
+            <div class="story-image reveal"><img src="img/story.jpg" alt="Natural furniture detail" /></div>
+            <div class="story-copy reveal">
+              <span class="eyebrow">Our philosophy</span>
+              <h2>Less noise. More room to live.</h2>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce non neque a nibh malesuada gravida ut a enim. In et accumsan ante. Vestibulum
+                molestie imperdiet interdum. In ut dolor eget lectus feugiat vehicula.
+              </p>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce non neque a nibh malesuada gravida ut a enim. In et accumsan ante. Vestibulum
+                molestie imperdiet interdum. In ut dolor eget lectus feugiat vehicula.
+              </p>
+              <a href="about.html" class="btn btn-outline-custom mt-3">Discover Furnora</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Stats -->
+      <section class="stats-section">
+        <div class="container">
+          <div class="row g-4 text-center">
+            <div class="col-6 col-lg-3">
+              <div class="stat"><strong class="counter" data-target="12">0</strong><span>Years crafting</span></div>
+            </div>
+            <div class="col-6 col-lg-3">
+              <div class="stat"><strong class="counter" data-target="48">0</strong><span>Collections</span></div>
+            </div>
+            <div class="col-6 col-lg-3">
+              <div class="stat"><strong class="counter" data-target="2000">0</strong><span>Happy homes</span></div>
+            </div>
+            <div class="col-6 col-lg-3">
+              <div class="stat"><strong class="counter" data-target="98">0</strong><span>% recommend us</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials carousel -->
+      <section class="section-pad">
+        <div class="container">
+          <div class="section-heading text-center reveal">
+            <span class="eyebrow">Customer stories</span>
+            <h2>Made for real life.</h2>
+          </div>
+          <div id="testimonialCarousel" class="carousel slide testimonial-carousel mt-5 reveal" data-bs-ride="carousel">
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <div class="testimonial-card">
+                  <div class="stars">★★★★★</div>
+                  <blockquote>“Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce non neque a nibh malesuada gravida ut a enim.”</blockquote>
+                  <div class="person">
+                    <img src="img/avatar-1.jpg" alt="Maya" />
+                    <div><strong>Maya R.</strong><span>Verified customer</span></div>
+                  </div>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <div class="testimonial-card">
+                  <div class="stars">★★★★★</div>
+                  <blockquote>“Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce non neque a nibh malesuada gravida ut a enim.”</blockquote>
+                  <div class="person">
+                    <img src="img/avatar-2.jpg" alt="Daniel" />
+                    <div><strong>Daniel K.</strong><span>Verified customer</span></div>
+                  </div>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <div class="testimonial-card">
+                  <div class="stars">★★★★★</div>
+                  <blockquote>“Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce non neque a nibh malesuada gravida ut a enim.”</blockquote>
+                  <div class="person">
+                    <img src="img/avatar-3.jpg" alt="Sofia" />
+                    <div><strong>Sofia L.</strong><span>Verified customer</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon"></span><span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+              <span class="carousel-control-next-icon"></span><span class="visually-hidden">Next</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="section-pad section-soft">
+        <div class="container narrow-container">
+          <div class="section-heading text-center reveal">
+            <span class="eyebrow">Questions, answered</span>
+            <h2>Before you bring it home.</h2>
+          </div>
+          <div class="accordion mt-5 reveal" id="faqAccordion">
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#faq1">How long does delivery take?</button>
+              </h3>
+              <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce non neque a nibh malesuada gravida ut a enim. In et accumsan ante. Vestibulum
+                  molestie imperdiet interdum. In ut dolor eget lectus feugiat vehicula.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq2">Can I return furniture?</button>
+              </h3>
+              <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce non neque a nibh malesuada gravida ut a enim. In et accumsan ante. Vestibulum
+                  molestie imperdiet interdum. In ut dolor eget lectus feugiat vehicula.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq3">What materials do you use?</button>
+              </h3>
+              <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce non neque a nibh malesuada gravida ut a enim. In et accumsan ante. Vestibulum
+                  molestie imperdiet interdum. In ut dolor eget lectus feugiat vehicula.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Newsletter -->
+      <section class="newsletter-section">
+        <div class="container">
+          <div class="newsletter-card reveal">
+            <div>
+              <span class="eyebrow light">Stay in the loop</span>
+              <h2>Good design, delivered occasionally.</h2>
+              <p>New collections, studio stories and useful home ideas. No clutter.</p>
+            </div>
+            <form class="newsletter-form" novalidate>
+              <label class="visually-hidden" for="newsletterEmail">Email address</label
+              ><input id="newsletterEmail" type="email" class="form-control" placeholder="Your email address" required /><button
+                class="btn btn-light-custom"
+                type="submit"
+              >
+                Subscribe
+              </button>
+              <div class="invalid-feedback">Please enter a valid email address.</div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-4">
+            <a class="navbar-brand footer-brand" href="index.html"><span class="brand-mark">F</span> Furnora</a>
+            <p class="footer-intro">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce non neque a nibh malesuada.</p>
+            <div class="socials">
+              <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a
+              ><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a
+              ><a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a
+              ><a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+            </div>
+          </div>
+          <div class="col-6 col-lg-2">
+            <h4>Shop</h4>
+            <ul>
+              <li><a href="shop.html">All furniture</a></li>
+              <li><a href="shop.html">Living room</a></li>
+              <li><a href="shop.html">Dining</a></li>
+              <li><a href="shop.html">Bedroom</a></li>
+            </ul>
+          </div>
+          <div class="col-6 col-lg-2">
+            <h4>About</h4>
+            <ul>
+              <li><a href="about.html">Our story</a></li>
+              <li><a href="about.html">Craftsmanship</a></li>
+              <li><a href="about.html">Materials</a></li>
+              <li><a href="contact.html">Journal</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-4">
+            <h4>Newsletter</h4>
+            <p>New pieces and home ideas, occasionally.</p>
+            <form class="newsletter-form footer-form">
+              <input type="email" class="form-control" placeholder="Email address" /><button class="btn btn-light-custom" type="submit">Join</button>
+            </form>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2045 Furnora. All rights reserved.</span>
+
+          <!--/*** The author’s attribution link below must remain intact on your website. ***/-->
+          <!--/*** If you wish to remove this credit link, please purchase a Credit Removal License from "https://htmlcodex.com/credit-removal". ***/-->
+          <span>Designed By <a href="https://htmlcodex.com">HTML Codex</a></span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to top -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Template JS -->
+    <script src="js/main.js"></script>
+  </body>
+</html>

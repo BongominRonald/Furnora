@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="" />
+    <title>Furnora - Furniture Website Template Free</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+    <!-- Bootstrap + Font Awesome -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" rel="stylesheet" />
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Preloader -->
+    <div id="preloader" aria-hidden="true">
+      <div class="loader-mark"><span></span><span></span><span></span></div>
+      <p>Furnora</p>
+    </div>
+
+    <!-- Custom cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <!-- Fixed Navigation -->
+    <header class="site-header">
+      <nav class="navbar navbar-expand-lg">
+        <div class="container">
+          <a class="navbar-brand" href="index.html"><span class="brand-mark">F</span> Furnora</a
+          ><button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+              <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+              <li class="nav-item"><a class="nav-link active" href="shop.html">Shop</a></li>
+              <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+              <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions d-flex align-items-center gap-3">
+              <a href="cart.html" class="icon-btn position-relative"><i class="fa-solid fa-bag-shopping"></i><span class="cart-count cart-count-js">0</span></a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Page Hero -->
+      <section class="page-hero">
+        <div class="container">
+          <span class="eyebrow">Checkout</span>
+          <h1>A calm finish to your order.</h1>
+          <p>Enter your delivery details and choose how you'd like to pay.</p>
+        </div>
+      </section>
+
+      <!-- Checkout -->
+      <section class="checkout-section">
+        <div class="container">
+          <div id="checkoutContent" class="checkout-grid">
+            <div>
+              <div class="checkout-card mb-4">
+                <h3>Contact information</h3>
+                <div class="row g-3">
+                  <div class="col-md-6"><label class="form-label">First name</label><input class="form-control" type="text" placeholder="Amelia" /></div>
+                  <div class="col-md-6"><label class="form-label">Last name</label><input class="form-control" type="text" placeholder="Rahman" /></div>
+                  <div class="col-12">
+                    <label class="form-label">Email address</label><input class="form-control" type="email" placeholder="hello@example.com" />
+                  </div>
+                  <div class="col-12"><label class="form-label">Phone</label><input class="form-control" type="tel" placeholder="+00 1XXX XXXXXX" /></div>
+                </div>
+              </div>
+              <div class="checkout-card mb-4">
+                <h3>Delivery address</h3>
+                <div class="row g-3">
+                  <div class="col-12">
+                    <label class="form-label">Address</label><input class="form-control" type="text" placeholder="House, road and area" />
+                  </div>
+                  <div class="col-md-6"><label class="form-label">City</label><input class="form-control" type="text" placeholder="City" /></div>
+                  <div class="col-md-6"><label class="form-label">Postcode</label><input class="form-control" type="text" placeholder="1234" /></div>
+                  <div class="col-12">
+                    <label class="form-label">Order note <span class="fw-normal text-muted">(optional)</span></label
+                    ><textarea class="form-control" rows="3" placeholder="Anything we should know about delivery?"></textarea>
+                  </div>
+                </div>
+              </div>
+              <div class="checkout-card">
+                <h3>Payment method</h3>
+                <label class="payment-option"
+                  ><span
+                    ><strong><i class="fa-solid fa-credit-card me-2"></i>Card payment</strong><span>Visa, Mastercard or Amex</span></span
+                  ><input type="radio" name="payment" checked /></label
+                ><label class="payment-option"
+                  ><span
+                    ><strong><i class="fa-solid fa-mobile-screen-button me-2"></i>Mobile payment</strong><span>Pay with your preferred wallet</span></span
+                  ><input type="radio" name="payment" /></label
+                ><label class="payment-option"
+                  ><span
+                    ><strong><i class="fa-solid fa-truck me-2"></i>Cash on delivery</strong><span>Available for selected locations</span></span
+                  ><input type="radio" name="payment"
+                /></label>
+              </div>
+            </div>
+            <aside class="checkout-card">
+              <span class="eyebrow">Your order</span>
+              <div id="checkoutItems" class="checkout-items"></div>
+              <div class="summary-line"><span>Subtotal</span><strong id="checkoutSubtotal">$0.00</strong></div>
+              <div class="summary-line"><span>Delivery</span><strong id="checkoutDelivery">$0.00</strong></div>
+              <div class="summary-line total"><span>Total</span><strong id="checkoutTotal">$0.00</strong></div>
+              <button id="placeOrder" class="btn btn-primary-custom w-100 mt-3">Place order</button>
+              <p class="small text-muted mt-3 mb-0 text-center">By placing your order, you agree to our shipping and return policies.</p>
+            </aside>
+          </div>
+          <div id="orderSuccess" class="order-success">
+            <div class="success-icon"><i class="fa-solid fa-check"></i></div>
+            <span class="eyebrow">Order confirmed</span>
+            <h2>Thank you for choosing Furnora.</h2>
+            <p>Your demo order has been placed successfully. Connect this button to your real payment/order API when moving to production.</p>
+            <a href="shop.html" class="btn btn-primary-custom">Back to shop</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-4">
+            <a class="navbar-brand footer-brand" href="index.html"><span class="brand-mark">F</span> Furnora</a>
+            <p class="footer-intro">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce non neque a nibh malesuada.</p>
+            <div class="socials">
+              <a href="#"><i class="fa-brands fa-instagram"></i></a><a href="#"><i class="fa-brands fa-facebook-f"></i></a
+              ><a href="#"><i class="fa-brands fa-pinterest-p"></i></a>
+            </div>
+          </div>
+          <div class="col-6 col-lg-2">
+            <h4>Shop</h4>
+            <ul>
+              <li><a href="shop.html">All furniture</a></li>
+              <li><a href="shop.html">Living room</a></li>
+              <li><a href="shop.html">Dining</a></li>
+              <li><a href="shop.html">Bedroom</a></li>
+            </ul>
+          </div>
+          <div class="col-6 col-lg-2">
+            <h4>About</h4>
+            <ul>
+              <li><a href="about.html">Our story</a></li>
+              <li><a href="about.html">Craftsmanship</a></li>
+              <li><a href="about.html">Materials</a></li>
+              <li><a href="contact.html">Journal</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-4">
+            <h4>Newsletter</h4>
+            <p>New pieces and home ideas, occasionally.</p>
+            <form class="newsletter-form footer-form">
+              <input type="email" class="form-control" placeholder="Email address" /><button class="btn btn-light-custom" type="submit">Join</button>
+            </form>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2045 Furnora. All rights reserved.</span>
+
+          <!--/*** The author’s attribution link below must remain intact on your website. ***/-->
+          <!--/*** If you wish to remove this credit link, please purchase a Credit Removal License from "https://htmlcodex.com/credit-removal". ***/-->
+          <span>Designed By <a href="https://htmlcodex.com">HTML Codex</a></span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to top -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Template JS -->
+    <script src="js/main.js"></script>
+  </body>
+</html>

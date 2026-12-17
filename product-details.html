@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="" />
+    <title>Furnora - Furniture Website Template Free</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+    <!-- Bootstrap + Font Awesome -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" rel="stylesheet" />
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Preloader -->
+    <div id="preloader" aria-hidden="true">
+      <div class="loader-mark"><span></span><span></span><span></span></div>
+      <p>Furnora</p>
+    </div>
+
+    <!-- Custom cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <!-- Fixed Navigation -->
+    <header class="site-header">
+      <nav class="navbar navbar-expand-lg">
+        <div class="container">
+          <a class="navbar-brand" href="index.html"><span class="brand-mark">F</span> Furnora</a>
+          <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+              <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+              <li class="nav-item"><a class="nav-link active" href="shop.html">Shop</a></li>
+              <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+              <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions d-flex align-items-center gap-3">
+              <button class="icon-btn"><i class="fa-solid fa-magnifying-glass"></i></button
+              ><a href="cart.html" class="icon-btn position-relative"
+                ><i class="fa-solid fa-bag-shopping"></i><span class="cart-count cart-count-js">0</span></a
+              >
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Page Hero -->
+      <section class="page-hero">
+        <div class="container">
+          <span class="eyebrow">Product details</span>
+          <p><a href="shop.html" class="text-link">Shop</a> / Seating / Lena Armchair</p>
+        </div>
+      </section>
+
+      <!-- Product Details -->
+      <section class="product-detail-section">
+        <div class="container">
+          <div class="row g-5 align-items-start">
+            <div class="col-lg-6 reveal">
+              <div class="product-gallery">
+                <div class="product-gallery-main"><img id="mainProductImage" src="img/product-1.png" alt="Lena Armchair" /></div>
+                <div class="product-thumbs">
+                  <button class="product-thumb active" data-image="img/product-1.png">
+                    <img src="img/product-1.png" alt="Lena Armchair front" /></button
+                  ><button class="product-thumb" data-image="img/product-2.png">
+                    <img src="img/product-2.png" alt="Lena Armchair side" /></button
+                  ><button class="product-thumb" data-image="img/product-3.png">
+                    <img src="img/product-3.png" alt="Lena Armchair detail" /></button
+                  ><button class="product-thumb" data-image="img/product-4.png">
+                    <img src="img/product-4.png" alt="Lena Armchair in room" />
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-6 reveal">
+              <div class="detail-copy">
+                <span class="detail-category">Seating</span>
+                <h1 class="detail-title">Lena Armchair</h1>
+                <div class="rating-row"><span class="stars">★★★★★</span><span>4.9 · 38 reviews</span></div>
+                <div class="detail-price">$429.00</div>
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce non neque a nibh malesuada gravida ut a enim. In et accumsan ante.
+                </p>
+                <div class="detail-options">
+                  <div class="mb-4">
+                    <span class="option-label">Finish</span>
+                    <div class="swatches">
+                      <button class="swatch active" style="background: #c8a98c" aria-label="Natural oak"></button
+                      ><button class="swatch" style="background: #5b4b3d" aria-label="Walnut"></button
+                      ><button class="swatch" style="background: #3f4a3c" aria-label="Olive"></button>
+                    </div>
+                  </div>
+                  <div>
+                    <span class="option-label">Quantity</span>
+                    <div class="qty-control">
+                      <button type="button" class="qty-minus">−</button><input id="productQty" value="1" inputmode="numeric" aria-label="Quantity" /><button
+                        type="button"
+                        class="qty-plus"
+                      >
+                        +
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                <div class="detail-actions">
+                  <button class="btn btn-primary-custom add-to-cart" data-id="lena" data-name="Lena Armchair" data-price="429" data-image="img/product-1.png">
+                    <i class="fa-solid fa-bag-shopping me-2"></i>Add to cart</button
+                  ><button class="btn btn-outline-custom heart-btn-static" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                </div>
+                <div class="detail-meta">
+                  <div><span>Material</span><strong>Solid oak · linen blend</strong></div>
+                  <div><span>Dimensions</span><strong>30 × 31 × 32 in</strong></div>
+                  <div><span>Delivery</span><strong>3–7 business days</strong></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Product Tab -->
+      <section class="product-tabs">
+        <div class="container">
+          <ul class="nav nav-tabs" id="productTabs">
+            <li class="nav-item"><button class="nav-link active" data-bs-toggle="tab" data-bs-target="#description">Description</button></li>
+            <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#materials">Materials & care</button></li>
+            <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#shipping">Shipping</button></li>
+          </ul>
+          <div class="tab-content">
+            <div class="tab-pane fade show active" id="description">
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce non neque a nibh malesuada gravida ut a enim. In et accumsan ante. Vestibulum
+                molestie imperdiet interdum. In ut dolor eget lectus feugiat vehicula. Maecenas auctor laoreet iaculis. Aliquam pretium, tortor eu imperdiet
+                tristique, metus lectus suscipit felis, non commodo sapien neque vel lorem. Vivamus placerat odio metus, a aliquam urna luctus vel. Praesent
+                elementum, augue ac sodales fringilla, elit metus lacinia leo, et iaculis massa enim tempor massa. Integer fringilla, lacus in convallis
+                aliquet, eros quam tempus elit, nec consequat nulla nisi eget ante. Nunc faucibus semper nibh, et dictum ligula consequat at.
+              </p>
+            </div>
+            <div class="tab-pane fade" id="materials">
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce non neque a nibh malesuada gravida ut a enim. In et accumsan ante. Vestibulum
+                molestie imperdiet interdum. In ut dolor eget lectus feugiat vehicula. Maecenas auctor laoreet iaculis. Aliquam pretium, tortor eu imperdiet
+                tristique, metus lectus suscipit felis, non commodo sapien neque vel lorem. Vivamus placerat odio metus, a aliquam urna luctus vel. Praesent
+                elementum, augue ac sodales fringilla, elit metus lacinia leo, et iaculis massa enim tempor massa. Integer fringilla, lacus in convallis
+                aliquet, eros quam tempus elit, nec consequat nulla nisi eget ante. Nunc faucibus semper nibh, et dictum ligula consequat at.
+              </p>
+            </div>
+            <div class="tab-pane fade" id="shipping">
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce non neque a nibh malesuada gravida ut a enim. In et accumsan ante. Vestibulum
+                molestie imperdiet interdum. In ut dolor eget lectus feugiat vehicula. Maecenas auctor laoreet iaculis. Aliquam pretium, tortor eu imperdiet
+                tristique, metus lectus suscipit felis, non commodo sapien neque vel lorem. Vivamus placerat odio metus, a aliquam urna luctus vel. Praesent
+                elementum, augue ac sodales fringilla, elit metus lacinia leo, et iaculis massa enim tempor massa. Integer fringilla, lacus in convallis
+                aliquet, eros quam tempus elit, nec consequat nulla nisi eget ante. Nunc faucibus semper nibh, et dictum ligula consequat at.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Related Products -->
+      <section class="related-section">
+        <div class="container">
+          <div class="section-heading d-flex justify-content-between align-items-end mb-5">
+            <div>
+              <span class="eyebrow">You may also like</span>
+              <h2>Complete the room.</h2>
+            </div>
+            <a href="shop.html" class="text-link">View all</a>
+          </div>
+          <div class="row g-4">
+            <div class="col-6 col-lg-3">
+              <article class="product-card">
+                <a href="product-details.html?id=product-1"
+                  ><div class="product-media"><span class="badge-soft">Bestseller</span><img src="img/product-1.png" alt="Milo Side Table" /></div>
+                  <div class="product-info">
+                    <p>Tables</p>
+                    <h3>Milo Side Table</h3>
+                    <div class="price">$189</div>
+                  </div></a
+                >
+              </article>
+            </div>
+            <div class="col-6 col-lg-3">
+              <article class="product-card">
+                <a href="product-details.html?id=product-2"
+                  ><div class="product-media"><img src="img/product-2.png" alt="Arlo Lounge Chair" /></div>
+                  <div class="product-info">
+                    <p>Seating</p>
+                    <h3>Arlo Lounge Chair</h3>
+                    <div class="price">$349</div>
+                  </div></a
+                >
+              </article>
+            </div>
+            <div class="col-6 col-lg-3">
+              <article class="product-card">
+                <a href="product-details.html?id=product-3"
+                  ><div class="product-media"><span class="badge-soft">New</span><img src="img/product-3.png" alt="Iris Coffee Table" /></div>
+                  <div class="product-info">
+                    <p>Tables</p>
+                    <h3>Iris Coffee Table</h3>
+                    <div class="price">$399</div>
+                  </div></a
+                >
+              </article>
+            </div>
+            <div class="col-6 col-lg-3">
+              <article class="product-card">
+                <a href="product-details.html?id=product-4"
+                  ><div class="product-media"><img src="img/product-4.png" alt="Wren Floor Lamp" /></div>
+                  <div class="product-info">
+                    <p>Lighting</p>
+                    <h3>Wren Floor Lamp</h3>
+                    <div class="price">$179</div>
+                  </div></a
+                >
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-4">
+            <a class="navbar-brand footer-brand" href="index.html"><span class="brand-mark">F</span> Furnora</a>
+            <p class="footer-intro">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce non neque a nibh malesuada.</p>
+            <div class="socials">
+              <a href="#"><i class="fa-brands fa-instagram"></i></a><a href="#"><i class="fa-brands fa-facebook-f"></i></a
+              ><a href="#"><i class="fa-brands fa-pinterest-p"></i></a>
+            </div>
+          </div>
+          <div class="col-6 col-lg-2">
+            <h4>Shop</h4>
+            <ul>
+              <li><a href="shop.html">All furniture</a></li>
+              <li><a href="shop.html">Living room</a></li>
+              <li><a href="shop.html">Dining</a></li>
+              <li><a href="shop.html">Bedroom</a></li>
+            </ul>
+          </div>
+          <div class="col-6 col-lg-2">
+            <h4>About</h4>
+            <ul>
+              <li><a href="about.html">Our story</a></li>
+              <li><a href="about.html">Craftsmanship</a></li>
+              <li><a href="about.html">Materials</a></li>
+              <li><a href="contact.html">Journal</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-4">
+            <h4>Newsletter</h4>
+            <p>New pieces and home ideas, occasionally.</p>
+            <form class="newsletter-form footer-form">
+              <input type="email" class="form-control" placeholder="Email address" /><button class="btn btn-light-custom" type="submit">Join</button>
+            </form>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2045 Furnora. All rights reserved.</span>
+
+          <!--/*** The author’s attribution link below must remain intact on your website. ***/-->
+          <!--/*** If you wish to remove this credit link, please purchase a Credit Removal License from "https://htmlcodex.com/credit-removal". ***/-->
+          <span>Designed By <a href="https://htmlcodex.com">HTML Codex</a></span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to top -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Template JS -->
+    <script src="js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,9 @@
+# Local form configuration with real credentials.
+php/config.local.php
+
+# Newsletter subscribers (server side data, not part of the template).
+data/*.csv
+
+# Operating system files.
+.DS_Store
+Thumbs.db

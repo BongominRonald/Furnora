@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="" />
+    <title>Furnora - Furniture Website Template Free</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+    <!-- Bootstrap + Font Awesome -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" rel="stylesheet" />
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+ <body>
+    <!-- Preloader -->
+    <div id="preloader" aria-hidden="true">
+      <div class="loader-mark"><span></span><span></span><span></span></div>
+      <p>Furnora</p>
+    </div>
+
+    <!-- Custom cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <!-- Fixed Navigation -->
+    <header class="site-header">
+      <nav class="navbar navbar-expand-lg">
+        <div class="container">
+          <a class="navbar-brand" href="index.html"><span class="brand-mark">F</span> Furnora</a>
+          <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+              <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+              <li class="nav-item"><a class="nav-link active" href="shop.html">Shop</a></li>
+              <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+              <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions d-flex align-items-center gap-3">
+              <button class="icon-btn"><i class="fa-solid fa-magnifying-glass"></i></button
+              ><a href="cart.html" class="icon-btn position-relative"
+                ><i class="fa-solid fa-bag-shopping"></i><span class="cart-count cart-count-js">0</span></a
+              >
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Page Hero -->
+      <section class="page-hero">
+        <div class="container">
+          <span class="eyebrow">The collection</span>
+          <h1>Furniture that settles in.</h1>
+          <p>Explore pieces designed around comfort, natural texture and everyday rituals.</p>
+        </div>
+      </section>
+
+      <!-- Shop -->
+      <section class="shop-section">
+        <div class="container">
+          <div class="shop-toolbar">
+            <div><span class="results-count">24 products</span></div>
+            <div class="d-flex gap-2">
+              <select class="form-select" aria-label="Sort products">
+                <option>Sort: Featured</option>
+                <option>Price: Low to high</option>
+                <option>Price: High to low</option>
+                <option>Newest</option>
+              </select>
+            </div>
+          </div>
+          <div class="row g-4">
+            <script>
+              const products = [
+                ["Lena Armchair", "Seating", "$429", "product-1", "New"],
+                ["Milo Side Table", "Tables", "$189", "product-2", "Bestseller"],
+                ["Nora Platform Bed", "Bedroom", "$899", "product-3", ""],
+                ["Owen Dining Table", "Dining", "$679", "product-4", "-15%"],
+                ["Arlo Lounge Chair", "Seating", "$349", "product-5", ""],
+                ["Sage Media Console", "Storage", "$589", "product-6", "New"],
+                ["Elio Bedside Table", "Bedroom", "$219", "product-7", ""],
+                ["Cove 3-Seater Sofa", "Living room", "$1,299", "product-8", "Bestseller"],
+                ["Mara Dining Chair", "Dining", "$249", "product-9", ""],
+                ["Theo Bookshelf", "Storage", "$529", "product-10", ""],
+                ["Iris Coffee Table", "Tables", "$399", "product-11", "New"],
+                ["Wren Floor Lamp", "Lighting", "$179", "product-12", ""],
+              ];
+              document.write(
+                products
+                  .map(
+                    (p) =>
+                      `<div class="col-6 col-md-4 col-lg-3 reveal"><article class="product-card"><a href="product-details.html?id=${p[3].replace("furnora-", "")}"><div class="product-media">${p[4] ? `<span class="badge-soft ${p[4].includes("-") ? "accent" : ""}">${p[4]}</span>` : ""}<button type="button" class="heart-btn" aria-label="Add ${p[0]} to wishlist" onclick="event.preventDefault();"><i class="fa-regular fa-heart"></i></button><img src="img/${p[3]}.png" alt="${p[0]}"></div><div class="product-info"><p>${p[1]}</p><h3>${p[0]}</h3><div class="price">${p[2]}</div></div></a></article></div>`,
+                  )
+                  .join(""),
+              );
+            </script>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-4">
+            <a class="navbar-brand footer-brand" href="index.html"><span class="brand-mark">F</span> Furnora</a>
+            <p class="footer-intro">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce non neque a nibh malesuada.</p>
+            <div class="socials">
+              <a href="#"><i class="fa-brands fa-instagram"></i></a><a href="#"><i class="fa-brands fa-facebook-f"></i></a
+              ><a href="#"><i class="fa-brands fa-pinterest-p"></i></a>
+            </div>
+          </div>
+          <div class="col-6 col-lg-2">
+            <h4>Shop</h4>
+            <ul>
+              <li><a href="shop.html">All furniture</a></li>
+              <li><a href="shop.html">Living room</a></li>
+              <li><a href="shop.html">Dining</a></li>
+              <li><a href="shop.html">Bedroom</a></li>
+            </ul>
+          </div>
+          <div class="col-6 col-lg-2">
+            <h4>About</h4>
+            <ul>
+              <li><a href="about.html">Our story</a></li>
+              <li><a href="about.html">Craftsmanship</a></li>
+              <li><a href="about.html">Materials</a></li>
+              <li><a href="contact.html">Journal</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-4">
+            <h4>Newsletter</h4>
+            <p>New pieces and home ideas, occasionally.</p>
+            <form class="newsletter-form footer-form" novalidate>
+              <input type="email" class="form-control" placeholder="Email address" required /><button class="btn btn-light-custom" type="submit">Join</button>
+            </form>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2045 Furnora. All rights reserved.</span>
+
+          <!--/*** The author’s attribution link below must remain intact on your website. ***/-->
+          <!--/*** If you wish to remove this credit link, please purchase a Credit Removal License from "https://htmlcodex.com/credit-removal". ***/-->
+          <span>Designed By <a href="https://htmlcodex.com">HTML Codex</a></span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to top -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Template JS -->
+    <script src="js/main.js"></script>
+  </body>
+</html>
