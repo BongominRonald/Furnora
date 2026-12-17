@@ -60,37 +60,6 @@ document.addEventListener("DOMContentLoaded", () => {
     counters.forEach(el => counterObserver.observe(el));
   }
 
-  // Newsletter validation
-  document.querySelectorAll(".newsletter-form").forEach(form => {
-    form.addEventListener("submit", e => {
-      e.preventDefault();
-      if (!form.checkValidity()) {
-        form.classList.add("was-validated");
-        return;
-      }
-      const button = form.querySelector("button");
-      if (button) {
-        button.textContent = "Subscribed ✓";
-        button.disabled = true;
-      }
-      const input = form.querySelector("input");
-      if (input) input.value = "";
-    });
-  });
-
-  // Contact form validation
-  const contactForm = document.getElementById("contactForm");
-  contactForm?.addEventListener("submit", e => {
-    e.preventDefault();
-    if (!contactForm.checkValidity()) {
-      contactForm.classList.add("was-validated");
-      return;
-    }
-    document.getElementById("formSuccess")?.classList.add("show");
-    contactForm.reset();
-    contactForm.classList.remove("was-validated");
-  });
-
   // Wishlist micro-interaction
   document.querySelectorAll(".heart-btn").forEach(button => {
     button.addEventListener("click", () => {
@@ -129,8 +98,8 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 // Furnora cart + product interactions
-// Demo storefront uses localStorage so the pages work together
-// without requiring a backend
+// The storefront uses localStorage so the pages work together
+// without requiring a backend. Forms are handled in js/forms.js.
 (function () {
   const CART_KEY = "furnoraCart";
   const getCart = () => JSON.parse(localStorage.getItem(CART_KEY) || "[]");
@@ -193,10 +162,9 @@ document.addEventListener("DOMContentLoaded", () => {
     }
     wrap.innerHTML = `<div class="table-responsive"><table class="table cart-table"><thead><tr><th>Product</th><th>Price</th><th>Quantity</th><th>Total</th><th></th></tr></thead><tbody>${cart.map(item => `<tr><td><div class="cart-product"><img src="${item.image}" alt="${item.name}"><div><small>Furnora collection</small><strong>${item.name}</strong></div></div></td><td>${money(item.price)}</td><td><div class="qty-control"><button type="button" data-cart-minus="${item.id}">−</button><input value="${item.qty}" data-cart-qty="${item.id}" aria-label="Quantity"><button type="button" data-cart-plus="${item.id}">+</button></div></td><td><strong>${money(item.price * item.qty)}</strong></td><td><button class="remove-item" type="button" data-remove-cart="${item.id}" aria-label="Remove ${item.name}"><i class="fa-solid fa-xmark"></i></button></td></tr>`).join("")}</tbody></table></div>`;
     const subtotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
-    const delivery = subtotal ? 0 : 0;
     document.getElementById("cartSubtotal").textContent = money(subtotal);
-    document.getElementById("cartDelivery").textContent = delivery ? money(delivery) : "Free";
-    document.getElementById("cartTotal").textContent = money(subtotal + delivery);
+    document.getElementById("cartDelivery").textContent = "Free";
+    document.getElementById("cartTotal").textContent = money(subtotal);
   }
 
   document.addEventListener("click", function (event) {
@@ -232,21 +200,17 @@ document.addEventListener("DOMContentLoaded", () => {
     document.getElementById("checkoutTotal").textContent = money(subtotal);
   }
 
-  document.getElementById("placeOrder")?.addEventListener("click", function () {
-    if (!getCart().length) return;
-    localStorage.removeItem(CART_KEY);
-    document.getElementById("checkoutContent")?.classList.add("d-none");
-    document.getElementById("orderSuccess")?.classList.add("show");
-    updateCartCount();
-  });
-
-  document.querySelectorAll(".newsletter-form").forEach(form => {
-    form.addEventListener("submit", function (event) {
-      event.preventDefault();
-      const button = form.querySelector("button");
-      if (button) { button.textContent = "Joined ✓"; button.disabled = true; }
-    });
-  });
+  // Small API used by js/forms.js after a successful order.
+  window.FurnoraStore = {
+    getCart,
+    clearCart: () => {
+      localStorage.removeItem(CART_KEY);
+      updateCartCount();
+    },
+    updateCartCount,
+    renderCartPage,
+    renderCheckout
+  };
 
   updateCartCount();
   renderCartPage();

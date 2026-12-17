@@ -104,27 +104,29 @@
             </div>
             <div class="col-lg-7 reveal">
               <div class="contact-card">
-                <form id="contactForm" novalidate>
+                <form id="contactForm" action="php/contact.php" method="post" novalidate>
+                  <input type="hidden" name="form_type" value="contact" />
+                  <input type="hidden" name="website" value="" />
                   <div class="row g-3">
                     <div class="col-md-6">
-                      <label for="name" class="form-label">Name</label><input id="name" class="form-control" type="text" required />
+                      <label for="name" class="form-label">Name</label><input id="name" name="name" class="form-control" type="text" required />
                       <div class="invalid-feedback">Please enter your name.</div>
                     </div>
                     <div class="col-md-6">
-                      <label for="email" class="form-label">Email</label><input id="email" class="form-control" type="email" required />
+                      <label for="email" class="form-label">Email</label><input id="email" name="email" class="form-control" type="email" required />
                       <div class="invalid-feedback">Please enter a valid email.</div>
                     </div>
                     <div class="col-12">
-                      <label for="subject" class="form-label">Subject</label><input id="subject" class="form-control" type="text" required />
+                      <label for="subject" class="form-label">Subject</label><input id="subject" name="subject" class="form-control" type="text" required />
                       <div class="invalid-feedback">Please add a subject.</div>
                     </div>
                     <div class="col-12">
-                      <label for="message" class="form-label">Message</label><textarea id="message" class="form-control" rows="6" required></textarea>
+                      <label for="message" class="form-label">Message</label><textarea id="message" name="message" class="form-control" rows="6" required></textarea>
                       <div class="invalid-feedback">Please tell us how we can help.</div>
                     </div>
                     <div class="col-12">
                       <button class="btn btn-primary-custom" type="submit">Send message <i class="fa-solid fa-arrow-right ms-2"></i></button>
-                      <div id="formSuccess" class="form-success mt-3" role="status">Thanks — your message is ready to be sent. We’ll be in touch shortly.</div>
+                      <div id="formSuccess" class="form-success mt-3" role="status"></div>
                     </div>
                   </div>
                 </form>
@@ -203,5 +205,6 @@
 
     <!-- Template JS -->
     <script src="js/main.js"></script>
+    <script src="js/forms.js"></script>
   </body>
 </html>

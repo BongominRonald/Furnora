@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Documentation — Furnora</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header sticky-top">
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">Furnora<span>.</span></a>
+        <a href="index.html" class="btn btn-outline-custom btn-sm">Back to website</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="py-5">
+    <div class="container" style="max-width: 920px;">
+      <span class="eyebrow">Documentation</span>
+      <h1 class="page-title mt-2">Furnora — Setup &amp; Customization Guide</h1>
+      <p class="text-muted mb-5">Furniture website template built with Bootstrap 5, vanilla JavaScript, Sass/SCSS and a self-contained PHP form backend.</p>
+
+      <div class="contact-card mb-4">
+        <h2 class="h4 mb-3">1. Requirements</h2>
+        <ul class="mb-0">
+          <li>Web server with <strong>PHP 7.4+</strong> (PHP 8 recommended): Apache, Nginx, XAMPP, Laragon or <code>php -S localhost:8000</code>.</li>
+          <li>Node.js + npm only if you want to recompile the SCSS (optional for running).</li>
+          <li>No database, no Composer packages required.</li>
+        </ul>
+      </div>
+
+      <div class="contact-card mb-4">
+        <h2 class="h4 mb-3">2. File structure</h2>
+        <pre class="mb-0" style="white-space: pre-wrap; font-size: .85rem;"><code>Furnora/
+├── index.html, shop.html, product-details.html, cart.html,
+│   checkout.html, about.html, contact.html      # template pages
+├── css/style.css                                # compiled stylesheet
+├── scss/style.scss                              # Sass source
+├── js/main.js                                   # UI, cart & wishlist (localStorage)
+├── js/forms.js                                  # AJAX handlers for all forms
+├── php/config.php                               # form settings (edit this)
+├── php/config.local.php                         # optional private overrides (git-ignored)
+├── php/mailer.php                               # mail() + SMTP transport
+├── php/contact.php                              # AJAX endpoint (contact, newsletter, order)
+├── data/newsletter-subscribers.csv              # subscriber log (created at runtime)
+├── documentation.html                           # this file
+└── README.md</code></pre>
+      </div>
+
+      <div class="contact-card mb-4">
+        <h2 class="h4 mb-3">3. Installation</h2>
+        <ol class="mb-0">
+          <li>Upload the entire folder to your PHP hosting, or run <code>php -S localhost:8000</code> inside the folder for local testing.</li>
+          <li>Copy <code>php/config.php</code> to <code>php/config.local.php</code> and edit the copy (keeps credentials out of version control).</li>
+          <li>Set <code>recipient_email</code>, <code>from_email</code> and <code>from_name</code>.</li>
+          <li>Choose <code>mail_method</code>: <code>'mail'</code> (PHP <code>mail()</code>) or <code>'smtp'</code> (built-in SMTP client).</li>
+          <li>When using SMTP, fill in <code>smtp.host</code>, <code>smtp.port</code>, <code>smtp.encryption</code> (<code>tls</code>, <code>ssl</code> or <code>none</code>), <code>smtp.username</code> and <code>smtp.password</code>.</li>
+          <li>Make <code>data/</code> writable by PHP. The bundled <code>data/.htaccess</code> blocks direct web access to the CSV on Apache.</li>
+        </ol>
+      </div>
+
+      <div class="contact-card mb-4">
+        <h2 class="h4 mb-3">4. Forms &amp; AJAX</h2>
+        <p>All forms post to <code>php/contact.php</code> with a <code>form_type</code> field and receive JSON when called via JavaScript (<code>X-Requested-With: XMLHttpRequest</code>).</p>
+        <div class="table-responsive">
+          <table class="table align-middle">
+            <thead><tr><th>Form</th><th>form_type</th><th>Fields</th></tr></thead>
+            <tbody>
+              <tr><td><code>contact.html</code> — <code>#contactForm</code></td><td><code>contact</code></td><td><code>name</code>, <code>email</code>, <code>subject</code>, <code>message</code></td></tr>
+              <tr><td>Newsletter forms (every page)</td><td><code>newsletter</code></td><td><code>email</code> (stored in <code>data/newsletter-subscribers.csv</code> and emailed to the site owner)</td></tr>
+              <tr><td><code>checkout.html</code> — <code>#placeOrder</code></td><td><code>order</code></td><td><code>first_name</code>, <code>last_name</code>, <code>email</code>, <code>phone</code>, <code>address</code>, <code>city</code>, <code>postcode</code>, <code>note</code>, <code>payment</code> (<code>card</code>/<code>mobile</code>/<code>cod</code>), <code>items</code> (JSON: <code>[{name, price, qty}]</code>)</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="mb-0"><strong>Protection:</strong> hidden honeypot field <code>website</code>, server-side validation, and a session rate limit (default 5 submissions per 300 seconds, configurable in <code>php/config.php</code>). Without JavaScript the forms still submit normally (<code>POST</code> to <code>php/contact.php</code>) and redirect back with <code>?form=success</code> or <code>?form=error</code>.</p>
+      </div>
+
+      <div class="contact-card mb-4">
+        <h2 class="h4 mb-3">5. Checkout &amp; cart</h2>
+        <ul class="mb-0">
+          <li>Products are added via buttons with <code>class="add-to-cart"</code> and <code>data-id</code>, <code>data-name</code>, <code>data-price</code>, <code>data-image</code>.</li>
+          <li>The cart is stored in <code>localStorage</code> under the key <code>furnoraCart</code>.</li>
+          <li>Placing an order validates the delivery fields, emails the order (including a server-calculated item table and total) to <code>recipient_email</code>, clears the cart on success and displays a confirmation with an order number such as <code>FRN-261218-A1B2</code>.</li>
+          <li>Payment selection is recorded on the order; no payment gateway is included. Hook your preferred gateway into the success handler in <code>js/forms.js</code> if you need real card processing.</li>
+        </ul>
+      </div>
+
+      <div class="contact-card mb-4">
+        <h2 class="h4 mb-3">6. Styling with Sass/SCSS</h2>
+        <p>The original stylesheet is compiled from <code>scss/style.scss</code>. Brand colours are declared as variables at the top of the file (<code>$primary</code>, <code>$accent</code>, <code>$bg</code>, ...).</p>
+        <pre class="mb-0" style="white-space: pre-wrap; font-size: .85rem;"><code>npx sass --no-source-map scss/style.scss css/style.css</code></pre>
+      </div>
+
+      <div class="contact-card mb-4">
+        <h2 class="h4 mb-3">7. Testing the forms locally</h2>
+        <ol class="mb-0">
+          <li>Start a PHP dev server: <code>php -S localhost:8000</code></li>
+          <li>For SMTP testing without a real mailbox, point <code>config.local.php</code> to a local mock SMTP server (e.g. MailHog on port 1025 with <code>encryption =&gt; 'none'</code>).</li>
+          <li>Submit the contact form, a newsletter form and a checkout order; confirm JSON responses and the received emails.</li>
+        </ol>
+      </div>
+
+      <div class="contact-card">
+        <h2 class="h4 mb-3">8. Credits &amp; license</h2>
+        <p>Template designed by <a href="https://htmlcodex.com" class="text-link">HTML Codex</a>. See <code>LICENSE.txt</code> for usage terms. The footer credit link is retained under the free license; a paid Credit Removal License can be purchased from HTML Codex. Premium support for the original template is offered by HTML Codex by email.</p>
+        <p class="mb-0 text-muted small">The PHP/AJAX form backend, SCSS source and this documentation were added to this repository.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer py-4">
+    <div class="container text-center small">
+      &copy; <span id="year"></span> Furnora. Designed By <a href="https://htmlcodex.com">HTML Codex</a>
+    </div>
+  </footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>

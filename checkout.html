@@ -70,25 +70,25 @@
               <div class="checkout-card mb-4">
                 <h3>Contact information</h3>
                 <div class="row g-3">
-                  <div class="col-md-6"><label class="form-label">First name</label><input class="form-control" type="text" placeholder="Amelia" /></div>
-                  <div class="col-md-6"><label class="form-label">Last name</label><input class="form-control" type="text" placeholder="Rahman" /></div>
+                  <div class="col-md-6"><label class="form-label">First name</label><input id="checkoutFirstName" name="first_name" class="form-control" type="text" placeholder="Amelia" required /></div>
+                  <div class="col-md-6"><label class="form-label">Last name</label><input id="checkoutLastName" name="last_name" class="form-control" type="text" placeholder="Rahman" required /></div>
                   <div class="col-12">
-                    <label class="form-label">Email address</label><input class="form-control" type="email" placeholder="hello@example.com" />
+                    <label class="form-label">Email address</label><input id="checkoutEmail" name="email" class="form-control" type="email" placeholder="hello@example.com" required />
                   </div>
-                  <div class="col-12"><label class="form-label">Phone</label><input class="form-control" type="tel" placeholder="+00 1XXX XXXXXX" /></div>
+                  <div class="col-12"><label class="form-label">Phone</label><input id="checkoutPhone" name="phone" class="form-control" type="tel" placeholder="+00 1XXX XXXXXX" required /></div>
                 </div>
               </div>
               <div class="checkout-card mb-4">
                 <h3>Delivery address</h3>
                 <div class="row g-3">
                   <div class="col-12">
-                    <label class="form-label">Address</label><input class="form-control" type="text" placeholder="House, road and area" />
+                    <label class="form-label">Address</label><input id="checkoutAddress" name="address" class="form-control" type="text" placeholder="House, road and area" required />
                   </div>
-                  <div class="col-md-6"><label class="form-label">City</label><input class="form-control" type="text" placeholder="City" /></div>
-                  <div class="col-md-6"><label class="form-label">Postcode</label><input class="form-control" type="text" placeholder="1234" /></div>
+                  <div class="col-md-6"><label class="form-label">City</label><input id="checkoutCity" name="city" class="form-control" type="text" placeholder="City" required /></div>
+                  <div class="col-md-6"><label class="form-label">Postcode</label><input id="checkoutPostcode" name="postcode" class="form-control" type="text" placeholder="1234" required /></div>
                   <div class="col-12">
                     <label class="form-label">Order note <span class="fw-normal text-muted">(optional)</span></label
-                    ><textarea class="form-control" rows="3" placeholder="Anything we should know about delivery?"></textarea>
+                    ><textarea id="checkoutNote" name="note" class="form-control" rows="3" placeholder="Anything we should know about delivery?"></textarea>
                   </div>
                 </div>
               </div>
@@ -97,15 +97,15 @@
                 <label class="payment-option"
                   ><span
                     ><strong><i class="fa-solid fa-credit-card me-2"></i>Card payment</strong><span>Visa, Mastercard or Amex</span></span
-                  ><input type="radio" name="payment" checked /></label
+                  ><input type="radio" name="payment" value="card" checked /></label
                 ><label class="payment-option"
                   ><span
                     ><strong><i class="fa-solid fa-mobile-screen-button me-2"></i>Mobile payment</strong><span>Pay with your preferred wallet</span></span
-                  ><input type="radio" name="payment" /></label
+                  ><input type="radio" name="payment" value="mobile" /></label
                 ><label class="payment-option"
                   ><span
                     ><strong><i class="fa-solid fa-truck me-2"></i>Cash on delivery</strong><span>Available for selected locations</span></span
-                  ><input type="radio" name="payment"
+                  ><input type="radio" name="payment" value="cod"
                 /></label>
               </div>
             </div>
@@ -123,7 +123,7 @@
             <div class="success-icon"><i class="fa-solid fa-check"></i></div>
             <span class="eyebrow">Order confirmed</span>
             <h2>Thank you for choosing Furnora.</h2>
-            <p>Your demo order has been placed successfully. Connect this button to your real payment/order API when moving to production.</p>
+            <p id="orderSuccessMessage">Your order has been placed successfully. A confirmation has been sent to our team and we will contact you shortly.</p>
             <a href="shop.html" class="btn btn-primary-custom">Back to shop</a>
           </div>
         </div>
@@ -186,5 +186,6 @@
 
     <!-- Template JS -->
     <script src="js/main.js"></script>
+    <script src="js/forms.js"></script>
   </body>
 </html>
