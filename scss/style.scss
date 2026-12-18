@@ -177,10 +177,11 @@ p { color: var(--muted); }
 .newsletter-card { background: var(--primary); color: white; padding: 55px clamp(28px, 6vw, 80px); border-radius: 28px; display: grid; grid-template-columns: 1fr .8fr; gap: 60px; align-items: center; }
 .newsletter-card h2 { margin: 0 0 10px; }
 .newsletter-card p { color: #d8ddcf; margin: 0; }
-.newsletter-form { display: flex; gap: 10px; position: relative; }
-.newsletter-form .form-control { min-height: 50px; border-radius: 999px; border: 1px solid rgba(255,255,255,.25); background: rgba(255,255,255,.08); color: white; padding-left: 20px; }
+.newsletter-form { display: flex; flex-wrap: wrap; gap: 10px; position: relative; }
+.newsletter-form .form-control { min-height: 50px; border-radius: 999px; border: 1px solid rgba(255,255,255,.25); background: rgba(255,255,255,.08); color: white; padding-left: 20px; flex: 1 1 180px; }
 .newsletter-form .form-control::placeholder { color: #d7ddd3; }
 .newsletter-form .invalid-feedback { position: absolute; top: 54px; left: 15px; }
+.newsletter-form .form-success { flex: 1 1 100%; }
 .footer-form .form-control { border-color: rgba(255,255,255,.2); }
 
 .site-footer { background: #242822; color: white; padding: 75px 0 25px; }

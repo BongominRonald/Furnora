@@ -244,7 +244,7 @@ switch ($formType) {
                     continue;
                 }
                 $items[] = [
-                    'name'  => mb_substr($name, 0, 120),
+                    'name'  => function_exists('mb_substr') ? mb_substr($name, 0, 120) : substr($name, 0, 120),
                     'price' => $price,
                     'qty'   => min($qty, 99),
                 ];

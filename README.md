@@ -37,7 +37,7 @@ Open `documentation.html` in a browser for the full guide.
 - `newsletter` — `email`
 - `order` — `first_name`, `last_name`, `email`, `phone`, `address`, `city`, `postcode`, `note`, `payment` (`card` / `mobile` / `cod`), `items` (JSON array of `{name, price, qty}`)
 
-Protection: hidden honeypot field `website`, server-side validation, session rate limit (5 submissions / 300 s by default). AJAX requests (`X-Requested-With: XMLHttpRequest`) receive JSON; normal form posts redirect back with `?form=success|error` (works without JavaScript).
+Protection: hidden honeypot field `website`, server-side validation, session rate limit (5 submissions / 300 s by default). AJAX requests (`X-Requested-With: XMLHttpRequest`) receive JSON; normal form posts redirect back with `?form=success|error`. Contact and newsletter forms work without JavaScript; checkout requires JavaScript because the cart is stored in `localStorage`.
 
 ## Checkout behaviour
 

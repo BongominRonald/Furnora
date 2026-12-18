@@ -765,6 +765,7 @@ p {
 
 .newsletter-form {
   display: flex;
+  flex-wrap: wrap;
   gap: 10px;
   position: relative;
 }
@@ -776,6 +777,7 @@ p {
   background: rgba(255, 255, 255, 0.08);
   color: white;
   padding-left: 20px;
+  flex: 1 1 180px;
 }
 
 .newsletter-form .form-control::placeholder {
@@ -786,6 +788,10 @@ p {
   position: absolute;
   top: 54px;
   left: 15px;
+}
+
+.newsletter-form .form-success {
+  flex: 1 1 100%;
 }
 
 .footer-form .form-control {

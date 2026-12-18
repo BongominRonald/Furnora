@@ -79,7 +79,7 @@
             </tbody>
           </table>
         </div>
-        <p class="mb-0"><strong>Protection:</strong> hidden honeypot field <code>website</code>, server-side validation, and a session rate limit (default 5 submissions per 300 seconds, configurable in <code>php/config.php</code>). Without JavaScript the forms still submit normally (<code>POST</code> to <code>php/contact.php</code>) and redirect back with <code>?form=success</code> or <code>?form=error</code>.</p>
+        <p class="mb-0"><strong>Protection:</strong> hidden honeypot field <code>website</code>, server-side validation, and a session rate limit (default 5 submissions per 300 seconds, configurable in <code>php/config.php</code>). Without JavaScript the contact and newsletter forms still submit normally (<code>POST</code> to <code>php/contact.php</code>) and redirect back with <code>?form=success</code> or <code>?form=error</code>; checkout requires JavaScript because the cart lives in the browser's <code>localStorage</code>.</p>
       </div>
 
       <div class="contact-card mb-4">
